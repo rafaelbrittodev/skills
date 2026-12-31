@@ -1,0 +1,13 @@
+{
+  "name": "rafa-skills",
+  "owner": { "name": "Rafael Brito" },
+  "plugins": [
+    {
+      "name": "rafa-skills",
+      "description": "Skills de Rafael Brito",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/personas-sinteticas-brasil"]
+    }
+  ]
+}
