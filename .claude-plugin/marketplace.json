@@ -1,14 +1,20 @@
 {
   "name": "rafa-skills",
-  "owner": { "name": "Rafael Brito" },
-  "metadata": { "description": "Skills de Rafael Brito" },
+  "owner": {
+    "name": "Rafael Brito"
+  },
+  "metadata": {
+    "description": "Skills de Rafael Brito"
+  },
   "plugins": [
     {
-      "name": "rafa-skills",
-      "description": "Skills de Rafael Brito",
+      "name": "personas-sinteticas-brasil",
+      "description": "Personas brasileiras com pesos do IBGE e da ABEP para testar o que você cria",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/personas-sinteticas-brasil"]
+      "skills": [
+        "./skills/personas-sinteticas-brasil"
+      ]
     }
   ]
 }
