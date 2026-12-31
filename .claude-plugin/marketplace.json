@@ -1,6 +1,7 @@
 {
   "name": "rafa-skills",
   "owner": { "name": "Rafael Brito" },
+  "metadata": { "description": "Skills de Rafael Brito" },
   "plugins": [
     {
       "name": "rafa-skills",
