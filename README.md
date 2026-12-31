@@ -45,7 +45,7 @@ Compacte a pasta da skill em `.zip` e envie na área de skills, se o seu plano p
 1. Copie `template/` para `skills/nome-da-skill/` (minúsculas e hífens).
 2. Preencha o `SKILL.md`. O `name` deve ser igual ao nome da pasta.
 3. Acrescente a skill no catálogo, o comando de instalação dela e uma entrada própria em `plugins` no `.claude-plugin/marketplace.json`.
-4. Rode `python3 scripts/validar.py`.
+4. Rode `python3 scripts/validar.py`. A GitHub Action repete essa checagem a cada envio.
 
 ## Licença
 
